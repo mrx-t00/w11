@@ -1,0 +1,59 @@
+[2m2026-04-26T01:34:14.922175Z[0m [31mERROR[0m [2mglazewm[0m[2m:[0m Shell exec failed for 'zebar'. Make sure the program exists and is accessible from your shell. Error: El usuario ha cancelado la operación. (0x800704C7)
+[2m2026-04-26T01:41:08.273186Z[0m [31mERROR[0m [2mglazewm[0m[2m:[0m Shell exec failed for 'zebar'. Make sure the program exists and is accessible from your shell. Error: El usuario ha cancelado la operación. (0x800704C7)
+[2m2026-04-26T01:55:39.530517Z[0m [31mERROR[0m [2mglazewm[0m[2m:[0m Shell exec failed for 'zebar'. Make sure the program exists and is accessible from your shell. Error: El usuario ha cancelado la operación. (0x800704C7)
+[2m2026-04-26T02:44:11.592191Z[0m [31mERROR[0m [2mglazewm[0m[2m:[0m gaps.outer_gap: invalid type: string "10px", expected struct RectDelta at line 11 column 14
+[2m2026-04-26T02:50:39.598831Z[0m [31mERROR[0m [2mglazewm[0m[2m:[0m window_effects.focused_window.border: invalid type: sequence, expected field identifier at line 27 column 7
+[2m2026-04-26T02:51:26.954110Z[0m [31mERROR[0m [2mglazewm[0m[2m:[0m window_effects.focused_window.border: invalid type: sequence, expected field identifier at line 25 column 7
+[2m2026-04-26T02:52:43.432524Z[0m [31mERROR[0m [2mglazewm[0m[2m:[0m window_rules[0]: missing field `commands` at line 23 column 5
+[2m2026-04-26T02:53:30.494200Z[0m [31mERROR[0m [2mglazewm[0m[2m:[0m window_rules[0].commands: unrecognized subcommand
+ at line 23 column 15
+[2m2026-04-26T02:55:58.593266Z[0m [31mERROR[0m [2mglazewm[0m[2m:[0m Shell exec failed for 'wt.exe'. Make sure the program exists and is accessible from your shell. Error: El usuario ha cancelado la operación. (0x800704C7)
+[2m2026-04-26T02:56:24.129272Z[0m [31mERROR[0m [2mglazewm[0m[2m:[0m Shell exec failed for 'wt.exe'. Make sure the program exists and is accessible from your shell. Error: El usuario ha cancelado la operación. (0x800704C7)
+[2m2026-04-26T02:56:26.822484Z[0m [31mERROR[0m [2mglazewm[0m[2m:[0m Shell exec failed for 'wt.exe'. Make sure the program exists and is accessible from your shell. Error: El usuario ha cancelado la operación. (0x800704C7)
+[2m2026-04-26T02:56:30.157844Z[0m [31mERROR[0m [2mglazewm[0m[2m:[0m Shell exec failed for 'wt.exe'. Make sure the program exists and is accessible from your shell. Error: El usuario ha cancelado la operación. (0x800704C7)
+[2m2026-04-26T02:59:51.649385Z[0m [31mERROR[0m [2mglazewm[0m[2m:[0m Shell exec failed for 'wt.exe'. Make sure the program exists and is accessible from your shell. Error: El usuario ha cancelado la operación. (0x800704C7)
+[2m2026-04-26T03:18:01.452781Z[0m [31mERROR[0m [2mglazewm[0m[2m:[0m Shell exec failed for 'codium'. Make sure the program exists and is accessible from your shell. Error: El usuario ha cancelado la operación. (0x800704C7)
+[2m2026-04-26T05:24:08.667657Z[0m [31mERROR[0m [2mglazewm[0m[2m:[0m No common ancestor between containers.
+[2m2026-04-26T05:24:10.208774Z[0m [31mERROR[0m [2mglazewm[0m[2m:[0m Window has no workspace.
+[2m2026-04-26T05:24:11.113203Z[0m [31mERROR[0m [2mglazewm[0m[2m:[0m Window has no workspace.
+[2m2026-04-26T05:24:11.743581Z[0m [31mERROR[0m [2mglazewm[0m[2m:[0m Window has no workspace.
+[2m2026-04-26T05:24:12.136402Z[0m [31mERROR[0m [2mglazewm[0m[2m:[0m Window has no workspace.
+[2m2026-04-26T05:24:13.129003Z[0m [31mERROR[0m [2mglazewm[0m[2m:[0m Window has no workspace.
+[2m2026-04-26T05:24:13.968386Z[0m [31mERROR[0m [2mglazewm[0m[2m:[0m Window has no workspace.
+[2m2026-04-26T05:24:16.040676Z[0m [31mERROR[0m [2mglazewm[0m[2m:[0m Window has no workspace.
+[2m2026-04-26T05:24:16.441476Z[0m [31mERROR[0m [2mglazewm[0m[2m:[0m Window has no workspace.
+[2m2026-04-26T05:24:16.593680Z[0m [31mERROR[0m [2mglazewm[0m[2m:[0m Window has no workspace.
+[2m2026-04-26T05:24:16.728984Z[0m [31mERROR[0m [2mglazewm[0m[2m:[0m Window has no workspace.
+[2m2026-04-26T05:24:17.008833Z[0m [31mERROR[0m [2mglazewm[0m[2m:[0m Window has no workspace.
+[2m2026-04-26T05:24:17.136009Z[0m [31mERROR[0m [2mglazewm[0m[2m:[0m Window has no workspace.
+[2m2026-04-26T05:24:20.345475Z[0m [31mERROR[0m [2mglazewm[0m[2m:[0m Window has no workspace.
+[2m2026-04-26T05:24:20.856738Z[0m [31mERROR[0m [2mglazewm[0m[2m:[0m Window has no workspace.
+[2m2026-04-26T05:24:21.041998Z[0m [31mERROR[0m [2mglazewm[0m[2m:[0m Window has no workspace.
+[2m2026-04-26T05:24:21.616593Z[0m [31mERROR[0m [2mglazewm[0m[2m:[0m Window has no workspace.
+[2m2026-04-26T05:24:22.033111Z[0m [31mERROR[0m [2mglazewm[0m[2m:[0m Window has no workspace.
+[2m2026-04-26T05:24:22.185712Z[0m [31mERROR[0m [2mglazewm[0m[2m:[0m Window has no workspace.
+[2m2026-04-26T05:24:22.336503Z[0m [31mERROR[0m [2mglazewm[0m[2m:[0m Window has no workspace.
+[2m2026-04-26T05:24:22.473237Z[0m [31mERROR[0m [2mglazewm[0m[2m:[0m Window has no workspace.
+[2m2026-04-26T05:24:22.609794Z[0m [31mERROR[0m [2mglazewm[0m[2m:[0m Window has no workspace.
+[2m2026-04-26T05:24:27.249804Z[0m [31mERROR[0m [2mglazewm[0m[2m:[0m Window has no workspace.
+[2m2026-04-26T05:24:30.001512Z[0m [31mERROR[0m [2mglazewm[0m[2m:[0m Window has no workspace.
+[2m2026-04-26T05:24:31.360815Z[0m [31mERROR[0m [2mglazewm[0m[2m:[0m Window has no workspace.
+[2m2026-04-26T05:24:31.672918Z[0m [31mERROR[0m [2mglazewm[0m[2m:[0m No ancestor to redraw.
+[2m2026-04-26T05:24:31.847903Z[0m [31mERROR[0m [2mglazewm[0m[2m:[0m Window has no workspace.
+[2m2026-04-26T05:24:34.265753Z[0m [31mERROR[0m [2mglazewm[0m[2m:[0m Window has no workspace.
+[2m2026-04-26T05:24:34.708402Z[0m [31mERROR[0m [2mglazewm[0m[2m:[0m Window has no workspace.
+[2m2026-04-26T05:24:35.076538Z[0m [31mERROR[0m [2mglazewm[0m[2m:[0m Window has no workspace.
+[2m2026-04-26T05:24:35.259624Z[0m [31mERROR[0m [2mglazewm[0m[2m:[0m Window has no workspace.
+[2m2026-04-26T05:24:35.426983Z[0m [31mERROR[0m [2mglazewm[0m[2m:[0m Window has no workspace.
+[2m2026-04-26T05:24:35.586446Z[0m [31mERROR[0m [2mglazewm[0m[2m:[0m Window has no workspace.
+[2m2026-04-26T05:24:35.745996Z[0m [31mERROR[0m [2mglazewm[0m[2m:[0m Window has no workspace.
+[2m2026-04-27T02:06:38.545430Z[0m [31mERROR[0m [2mglazewm[0m[2m:[0m Shell exec failed for 'powertoys run'. Make sure the program exists and is accessible from your shell. Error: El usuario ha cancelado la operación. (0x800704C7)
+[2m2026-04-27T02:14:35.202168Z[0m [31mERROR[0m [2mglazewm[0m[2m:[0m Shell exec failed for 'word'. Make sure the program exists and is accessible from your shell. Error: El usuario ha cancelado la operación. (0x800704C7)
+[2m2026-04-27T03:32:16.785883Z[0m [31mERROR[0m [2mglazewm[0m[2m:[0m keybindings[22].commands: one or more required arguments were not provided
+ at line 154 column 15
+[2m2026-04-27T03:32:23.492760Z[0m [31mERROR[0m [2mglazewm[0m[2m:[0m keybindings[22].commands: one or more required arguments were not provided
+ at line 154 column 15
+[2m2026-04-28T13:56:36.167015Z[0m [31mERROR[0m [2mglazewm[0m[2m:[0m Shell exec failed for 'powertoys run'. Make sure the program exists and is accessible from your shell. Error: El usuario ha cancelado la operación. (0x800704C7)
+[2m2026-04-29T19:32:44.439778Z[0m [31mERROR[0m [2mglazewm[0m[2m:[0m Shell exec failed for 'task'. Make sure the program exists and is accessible from your shell. Error: El usuario ha cancelado la operación. (0x800704C7)
+[2m2026-04-29T19:32:50.476322Z[0m [31mERROR[0m [2mglazewm[0m[2m:[0m Shell exec failed for 'task'. Make sure the program exists and is accessible from your shell. Error: El usuario ha cancelado la operación. (0x800704C7)
+[2m2026-04-29T19:32:52.716765Z[0m [31mERROR[0m [2mglazewm[0m[2m:[0m Shell exec failed for 'task'. Make sure the program exists and is accessible from your shell. Error: El usuario ha cancelado la operación. (0x800704C7)
